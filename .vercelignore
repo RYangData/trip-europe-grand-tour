@@ -1,0 +1,10 @@
+# Vercel stops reading .gitignore once this file exists, so its entries are repeated here.
+node_modules/
+.next/
+.vercel/
+.DS_Store
+*.tsbuildinfo
+.env*
+.firecrawl/
+# Originals of private documents (tickets, boarding passes, old pages). Never deployed.
+_private/

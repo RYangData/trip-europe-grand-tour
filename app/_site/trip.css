@@ -1,0 +1,111 @@
+/* Shared by the trip pages (/austria and its sub-pages, /spain). Loaded with home.css by TripShell.
+   Gives them the home page's tokens, header and footer; page layouts stay in austria.css / spain.css. */
+.gt-trip {
+  --fs-display: clamp(2.75rem, 6.4vw, 5.25rem);
+  --fs-h1: clamp(2rem, 4vw, 3.125rem);
+  --fs-h2: 1.5rem;
+  --fs-h3: 1.125rem;
+  --fs-body: 1rem;
+  --fs-caption: 0.875rem;
+  --fs-label: 0.75rem;
+  /* Names the older trip stylesheets and inline styles still use, pointed at the site palette. */
+  --muted: var(--soft);
+  --navy: var(--oxblood);
+  --burgundy: var(--oxblood);
+  --green: var(--pine);
+  --gold: var(--brass);
+  --antique: var(--brass);
+  --well-radius: 10px;
+  min-height: 100vh;
+  background: var(--paper);
+}
+.gt-trip .gt-trips > button.is-current {
+  background: var(--oxblood);
+  color: #fff8ea;
+}
+.gt-trip .gt-trips-menu a[aria-current],
+.gt-trip .gt-mobile-nav a[aria-current] {
+  color: var(--oxblood);
+  font-weight: 600;
+}
+.gt-trip .gt-footer {
+  margin-top: 0;
+}
+.gt-trip .eyebrow {
+  font: 600 var(--fs-label) / 1.4 var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--oxblood);
+}
+.gt-trip .gt-mast-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px 24px;
+  margin: 24px 0 8px;
+}
+.gt-trip .leaflet-container {
+  font-family: var(--sans);
+  font-size: var(--fs-caption);
+  border-radius: var(--well-radius);
+  z-index: 0;
+}
+.gt-trip .leaflet-popup-content-wrapper {
+  background: var(--card);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: var(--well-radius);
+  box-shadow: 0 1px 2px rgba(43, 42, 37, 0.08), 0 18px 40px -18px rgba(43, 42, 37, 0.35);
+}
+.gt-trip .leaflet-popup-tip {
+  background: var(--card);
+}
+.gt-trip .leaflet-control-attribution {
+  font-size: var(--fs-label);
+  background: rgba(255, 250, 240, 0.85);
+}
+@media (max-width: 960px) {
+  /* On phones the page's own day rail or quick links are the sticky element, not the site header. */
+  .gt-trip .gt-header {
+    position: static;
+  }
+  .gt-trip .gt-footer {
+    padding-bottom: 28px;
+  }
+}
+
+/* Hidden values: a dotted chip wherever a private value was removed on purpose. */
+.gt .gt-hidden {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0 8px;
+  margin: 0 1px;
+  border: 1px dashed #8b7c60;
+  border-radius: 999px;
+  background: repeating-linear-gradient(135deg, rgba(139, 124, 96, 0.14) 0 4px, transparent 4px 8px);
+  color: var(--soft);
+  font: 500 var(--fs-label) / 1.7 var(--sans);
+  letter-spacing: 0.02em;
+  text-transform: none;
+  text-decoration: none;
+  white-space: nowrap;
+  vertical-align: baseline;
+}
+.gt .gt-hidden::before {
+  content: "";
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: currentColor;
+  opacity: 0.6;
+}
+.gt .gt-private-note {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  flex-wrap: wrap;
+  margin: 0 0 16px;
+  color: var(--soft);
+  font-size: var(--fs-caption);
+}

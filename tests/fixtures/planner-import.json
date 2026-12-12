@@ -1,0 +1,22 @@
+{
+  "version": 1,
+  "activeId": "family",
+  "plans": [
+    {
+      "id": "family",
+      "name": "Family import test",
+      "stops": [
+        {
+          "id": "return",
+          "city": "london",
+          "start": "2026-11-13",
+          "nights": 2,
+          "status": "agreed",
+          "notes": "Return buffer agreed together."
+        }
+      ],
+      "decisions": [],
+      "quotes": []
+    }
+  ]
+}
